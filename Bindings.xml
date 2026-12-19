@@ -1,0 +1,8 @@
+<Bindings>
+    <Binding name="AURELLIANUI_HUB" header="AURELLIANUI" category="ADDONS">
+        if AurellianUI_OpenHub then AurellianUI_OpenHub() end
+    </Binding>
+    <Binding name="AURELLIANUI_EMOTES" runOnUp="true" category="ADDONS">
+        if AurellianUI_EmoteWheel then AurellianUI_EmoteWheel(keystate) end
+    </Binding>
+</Bindings>

@@ -1,0 +1,20 @@
+## Interface: 16001
+## Title: |cffd9b559Aurellian|r UI
+## Notes: Clean, New World-inspired interface: loot feed, feature hub, chat polish, clean hotbar.
+## Author: Nathan
+## Version: 0.2.0
+## SavedVariables: AurellianUIDB
+## OptionalDeps: Bartender4, Baganator, Syndicator, Leatrix_Plus
+## IconTexture: Interface\Icons\INV_Misc_Gem_Topaz_02
+## Category: User Interface
+
+Core.lua
+Style.lua
+Modules\LootFeed.lua
+Modules\Chat.lua
+Modules\Toasts.lua
+Modules\Hub.lua
+Modules\Hotbar.lua
+Modules\Inventory.lua
+Modules\EmoteWheel.lua
+Options.lua
